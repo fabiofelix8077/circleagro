@@ -1,0 +1,22 @@
+# Dependências e artefactos
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+coverage/
+
+# Segredos e variáveis locais
+.env
+.env.*
+!.env.example
+!**/.env.example
+**/.env
+**/.env.local
+
+# Sistema/editor
+*.log
+.DS_Store
+.vscode/
+.idea/
+*.tmp
+.tmp/
